@@ -6,21 +6,25 @@
 
 ### A little about me!
 
-<img align="right" src="./minecraft-duo.webp" width="210" alt="Me and my boyfriend in Minecraft" />
-
-Hi everybody! (˶ᵔ ᵕ ᵔ˶)
-
-I'm a college student who's still figuring things out. When I'm not studying, you'll probably find me playing Minecraft or whatever game I can get my hands on.
-
-I'm also learning programming alongside my boyfriend, so we're pretty much figuring things out together.
-
-<img src="./pizza.png" width="54" alt="Pixel art pizza" />
-
-This probably won't be my forever GitHub account, but everyone's gotta start somewhere. I'm just here to explore, make HUGEE mistakes, learn at my own pace, and build cool little things along the way.
-
-Let's see where this takes me! (˶˃ ᵕ ˂˶)
-
-<br clear="all" />
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <p>Hi everybody! (˶ᵔ ᵕ ᵔ˶)</p>
+      <p>I'm a college student who's still figuring things out. When I'm not studying, you'll probably find me playing Minecraft or whatever game I can get my hands on.</p>
+      <p>I'm also learning programming alongside my boyfriend, so we're pretty much figuring things out together.</p>
+      <p align="center">
+        <img src="./pizza.png" width="100" alt="Pixel art pizza" />
+      </p>
+      <p>This probably won't be my forever GitHub account, but everyone's gotta start somewhere. I'm just here to explore, make HUGEE mistakes, learn at my own pace, and build cool little things along the way.</p>
+      <p>Let's see where this takes me! (˶˃ ᵕ ˂˶)</p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="./minecraft-duo.webp" width="290" alt="Me and my boyfriend in Minecraft" />
+      <br />
+      <sub><i>my favorite player two ♡</i></sub>
+    </td>
+  </tr>
+</table>
 
 ### Currently learning:
 
@@ -53,5 +57,5 @@ Hopefully, I'll get around to learning all of these someday!
 </p>
 
 <p align="center">
-  <img src="./cozy-video.gif" width="600" alt="Cozy looping animation" />
+  <img src="./cozy-video.gif" width="100%" alt="Cozy looping cat and koi pond ending banner" />
 </p>
