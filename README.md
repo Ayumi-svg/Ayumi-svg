@@ -21,7 +21,7 @@
     <td width="35%" align="center" valign="middle">
       <img src="./minecraft-duo.webp" width="290" alt="Me and my boyfriend in Minecraft" />
       <br />
-      <sub><i>my favorite player two ♡</i></sub>
+      <sub><i>my player two, yessir</i></sub>
     </td>
   </tr>
 </table>
