@@ -10,13 +10,13 @@
   <tr>
     <td width="65%" valign="top">
       <p>Hi everybody! (˶ᵔ ᵕ ᵔ˶)</p>
-      <p>I'm a college student who's still figuring things out. When I'm not studying, you'll probably find me playing Minecraft or whatever game I can get my hands on.</p>
+      <p>I'm a DataSci college student who's still figuring things out. When I'm not studying, you'll probably find me playing Minecraft or whatever game I can get my hands on [HAHAHAHAH].</p>
       <p>I'm also learning programming alongside my boyfriend, so we're pretty much figuring things out together.</p>
       <p align="center">
         <img src="./pizza.png" width="100" alt="Pixel art pizza" />
       </p>
-      <p>This probably won't be my forever GitHub account, but everyone's gotta start somewhere. I'm just here to explore, make HUGEE mistakes, learn at my own pace, and build cool little things along the way.</p>
-      <p>Let's see where this takes me! (˶˃ ᵕ ˂˶)</p>
+      <p>This probably won't be my forever GitHub accounttt. I'm just here to explore stuff and make HUGEE mistakes, and of course, to learn at my own pace, and build cool little things along the way.</p>
+      <p>Lesssssssssgooooooo (˶˃ ᵕ ˂˶)</p>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="./minecraft-duo.webp" width="290" alt="Me and my boyfriend in Minecraft" />
