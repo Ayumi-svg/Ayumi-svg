@@ -21,7 +21,7 @@
     <td width="35%" align="center" valign="middle">
       <img src="./minecraft-duo.webp" width="290" alt="Me and my boyfriend in Minecraft" />
       <br />
-      <sub><i>my player two, yessir</i></sub>
+      <sub><i>my player two, yessirrrrr</i></sub>
     </td>
   </tr>
 </table>
@@ -34,8 +34,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="45" alt="R" title="R" />
 </p>
 
-Python · R
-
 ### On my learning wishlist:
 
 <p>
@@ -47,8 +45,6 @@ Python · R
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="45" alt="SQL" title="SQL" />
 </p>
-
-C · C++ · Java · SQL
 
 Hopefully, I'll get around to learning all of these someday!
 
