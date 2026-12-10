@@ -17,6 +17,17 @@
       </p>
       <p>This probably won't be my forever GitHub accounttt. I'm just here to explore stuff and make HUGEE mistakes, and of course, to learn at my own pace, and build cool little things along the way.</p>
       <p>Lesssssssssgooooooo (˶˃ ᵕ ˂˶)</p>
+      <pre>
+        <br>
+    ╭──────────────────────╮
+    │  learning.exe        │
+    │  █████         38%   │
+    │  please be patient.. │
+    ╰──────────────────────╯
+        (\_/)
+        (•_•)
+        / >⌨
+        </pre>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="./minecraft-duo.webp" width="290" alt="Me and my boyfriend in Minecraft" />
